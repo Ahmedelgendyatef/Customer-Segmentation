@@ -66,7 +66,7 @@ An interactive Streamlit dashboard is also developed to visualize customer segme
 
 ## GitHub Repository
 
-[View Project on GitHub](ADD_GITHUB_URL_HERE)
+[View Project on GitHub](https://github.com/Ahmedelgendyatef/Customer-Segmentation)
 
 ## Run the Project Locally
 
