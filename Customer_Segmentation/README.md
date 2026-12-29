@@ -62,7 +62,7 @@ An interactive Streamlit dashboard is also developed to visualize customer segme
 
 ## Live Demo
 
-[Open Streamlit App](http://localhost:8501/)
+[Open Streamlit App](https://customer-segmentation-ewzgtdhppmyfv83ke83zww.streamlit.app/)
 
 ## GitHub Repository
 
